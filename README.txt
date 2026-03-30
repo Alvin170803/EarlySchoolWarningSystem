@@ -194,12 +194,10 @@ PRIVACY & DATA SECURITY
 SUPPORT
 -------
 This software was developed by:
-  Ainebyona Alvin Police
-  Department of Computer Science, COCIS
+  Ainebyona Alvin et al.
   Makerere University
   ainebyona.alvinpolice@students.mak.ac.ug
 
 ================================================================
   EDUCATIONAL EARLY WARNING SYSTEM  |  Version 1.0
-  Makerere University — Department of Computer Science
 ================================================================
