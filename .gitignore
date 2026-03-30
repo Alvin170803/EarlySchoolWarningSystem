@@ -1,0 +1,6 @@
+# Exclude build artifacts
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo

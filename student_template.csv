@@ -1,0 +1,4 @@
+student_id,previous_gpa,attendance_percentage,study_hours_per_day,social_media_hours,netflix_hours,screen_time,sleep_hours,time_management_score,motivation_level,exam_anxiety_score,mental_health_rating,stress_level,parental_support_level,exercise_frequency,social_activity,age,gender,diet_quality,extracurricular_participation,part_time_job,access_to_tutoring,family_income_range,internet_quality,parental_education_level,learning_style,study_environment
+STU001,3.2,78.0,5.5,3.0,1.5,8.0,7.0,6.0,7,5.0,7.0,4.5,7,3,4,20,Female,Good,Yes,No,Yes,Medium,High,Bachelor,Visual,Home
+STU002,2.8,65.0,7.0,4.0,2.0,9.0,5.5,4.0,5,8.0,4.0,7.5,3,1,2,21,Male,Poor,No,Yes,No,Low,Low,High School,Reading,Library
+STU003,3.8,91.0,4.0,1.0,0.5,6.0,8.0,8.0,9,3.0,9.0,2.0,9,5,7,19,Female,Good,Yes,No,Yes,High,High,Master,Auditory,Co-Learning Group
